@@ -1,0 +1,1 @@
+import{t as e}from"./usePersistentState-AV_4g3rZ.js";function t(){return e(`layout:side-links-hidden`,!1)}export{t};
