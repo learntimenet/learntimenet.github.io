@@ -1,1 +1,0 @@
-import{s as e}from"./LoaderHider-Cyu8XQ_H.js";function t(){return e(`layout:side-links-hidden`,!1)}export{t};
