@@ -1,1 +1,0 @@
-import{s as e}from"./LoaderHider-BljOt9S2.js";function t(){return e(`layout:side-links-hidden`,!1)}export{t};

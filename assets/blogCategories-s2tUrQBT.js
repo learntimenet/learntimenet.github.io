@@ -1,0 +1,1 @@
+var e=[{id:`essentials`,name:`Guides`},{id:`system-design`,name:`System design`},{id:`projects`,name:`Projects`},{id:`cheatsheet`,name:`Cheat sheets`},{id:`leetcode`,name:`LeetCode`}];export{e as t};
