@@ -1,0 +1,1 @@
+import{r as e}from"./resolveBackground-Ip8Cot1W.js";function t(t,n){return typeof t==`string`&&(n.some(({id:e})=>e===t)||e(t)!==null)}export{t};
