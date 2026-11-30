@@ -1,0 +1,1 @@
+import{r as e}from"./resolveBackground-0K7LOZ2m.js";function t(t,n){return typeof t==`string`&&(n.some(({id:e})=>e===t)||e(t)!==null)}export{t};
