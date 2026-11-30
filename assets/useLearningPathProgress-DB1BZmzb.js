@@ -1,0 +1,1 @@
+import{a as e}from"./LoaderHider-_v7_5WbV.js";var t=e=>Array.isArray(e)&&e.every(e=>typeof e==`string`);function n(n){return e(`learning-path:${n}`,[],t)}export{n as t};
