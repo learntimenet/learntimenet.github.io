@@ -486,7 +486,7 @@
   </url>
   <url>
     <loc>https://learntime.net/daily/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/exams/</loc>
@@ -862,7 +862,7 @@
   </url>
   <url>
     <loc>https://learntime.net/products/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/products/cheat-sheets-ebook/</loc>
@@ -878,7 +878,7 @@
   </url>
   <url>
     <loc>https://learntime.net/products/developer-quiz-book-ebook/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/products/interview-playbook-ebook/</loc>
@@ -898,7 +898,11 @@
   </url>
   <url>
     <loc>https://learntime.net/quiz/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/quiz/angular/</loc>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/css/</loc>
@@ -929,6 +933,14 @@
     <lastmod>2026-11-27</lastmod>
   </url>
   <url>
+    <loc>https://learntime.net/quiz/kubernetes/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/quiz/nodejs/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
     <loc>https://learntime.net/quiz/python/</loc>
     <lastmod>2026-11-27</lastmod>
   </url>
@@ -937,12 +949,20 @@
     <lastmod>2026-11-27</lastmod>
   </url>
   <url>
+    <loc>https://learntime.net/quiz/rest-api/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
     <loc>https://learntime.net/quiz/spring/</loc>
     <lastmod>2026-11-27</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/sql/</loc>
     <lastmod>2026-11-27</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/quiz/system-design/</loc>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/typescript/</loc>
