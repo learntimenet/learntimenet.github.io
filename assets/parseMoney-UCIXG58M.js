@@ -1,0 +1,1 @@
+function e(e){let t=e.trim().replace(/[\s$€£¥]/g,``),n=/,\d{1,2}$/.test(t)?t.replace(/\./g,``).replace(`,`,`.`):t.replace(/,/g,``);return/^\d+(\.\d+)?$/.test(n)?Number(n):null}export{e as t};
