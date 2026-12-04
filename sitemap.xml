@@ -502,7 +502,7 @@
   </url>
   <url>
     <loc>https://learntime.net/daily/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/exams/</loc>
@@ -910,7 +910,7 @@
   </url>
   <url>
     <loc>https://learntime.net/products/developer-quiz-book-ebook/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/products/interview-playbook-ebook/</loc>
@@ -950,7 +950,7 @@
   </url>
   <url>
     <loc>https://learntime.net/quiz/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/angular/</loc>
@@ -995,6 +995,10 @@
   <url>
     <loc>https://learntime.net/quiz/linux/</loc>
     <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/quiz/microservices/</loc>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/nodejs/</loc>
