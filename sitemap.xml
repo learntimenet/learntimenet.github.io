@@ -1054,7 +1054,7 @@
   </url>
   <url>
     <loc>https://learntime.net/tools/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/tools/age-calculator/</loc>
@@ -1339,6 +1339,10 @@
   <url>
     <loc>https://learntime.net/tools/yaml-json-converter/</loc>
     <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/tools/youtube-refresh-token-generator/</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/visualizers/</loc>
