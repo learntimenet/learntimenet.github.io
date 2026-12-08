@@ -1,0 +1,1 @@
+import{n as e}from"./resolveBackground-82T_pPWI.js";function t(t,n){return typeof t==`string`&&(n.some(({id:e})=>e===t)||e(t)!==null)}export{t};
