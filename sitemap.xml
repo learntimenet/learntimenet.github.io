@@ -10,11 +10,11 @@
   </url>
   <url>
     <loc>https://learntime.net/blog/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/cheatsheet/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/cheatsheet/angular/</loc>
@@ -27,6 +27,10 @@
   <url>
     <loc>https://learntime.net/blog/cheatsheet/git/</loc>
     <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/blog/cheatsheet/go/</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/cheatsheet/java/</loc>
@@ -894,7 +898,7 @@
   </url>
   <url>
     <loc>https://learntime.net/products/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/products/bulk-files-creator-extension/</loc>
@@ -902,7 +906,7 @@
   </url>
   <url>
     <loc>https://learntime.net/products/cheat-sheets-ebook/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/products/claude-associate-exams-ebook/</loc>
@@ -1050,7 +1054,7 @@
   </url>
   <url>
     <loc>https://learntime.net/sitemap/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/tools/</loc>
